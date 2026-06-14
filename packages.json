@@ -2,7 +2,7 @@
   {
     "package": "mediationverse",
     "url": "https://github.com/Data-Wise/mediationverse",
-    "branch": "dev"
+    "branch": "main"
   },
   {
     "package": "medfit",
@@ -16,7 +16,7 @@
   {
     "package": "medrobust",
     "url": "https://github.com/Data-Wise/medrobust",
-    "branch": "dev"
+    "branch": "main"
   },
   {
     "package": "probmed",
@@ -26,11 +26,11 @@
   {
     "package": "missingmed",
     "url": "https://github.com/Data-Wise/missingmed",
-    "branch": "dev"
+    "branch": "main"
   },
   {
     "package": "RMediation",
     "url": "https://github.com/Data-Wise/rmediation",
-    "branch": "dev"
+    "branch": "main"
   }
 ]
